@@ -1,0 +1,11 @@
+Step 1:
+- Convert the continuous equation that accepts all real values, into a digital discrete function 
+    - This is done by converting the L by L continous boundary into an L by L grid, that has tiles of L / N size for N by N tiles. Ultimately, leaving with u{i,j}(t)
+    - Time is also converted into discrete form, meaning it is split into tiles as well, forming u{n}{ij}, corresponding to the temperature at time n on the grid, at coordinate i, j.
+- Find du/dt
+    - This means we have to take the taylor expansion of u(t + change in t) to the second order, then rearrage to get the partial derivative of the first order
+- Find d2u/dx2
+    - This is done by adding the taylor expansions of u(x + change in x) and u(x - change in x) symbolising one step back and one step forward, cancelling out the first order derivative, allowing to rearrange for the second order derivative.
+- Find change in t
+    - Due to CFL condition, 4 * r <= 1 (r = diffusivity * change in t / change in x^2) due to the 4 neighbours in the bracket for the 2d heat equation, therefore rearranged for change in t, and plugging in the thermal diffusivity and change in x (from grid size and boundary size), you get change in t
+- 
